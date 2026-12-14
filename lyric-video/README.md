@@ -20,13 +20,22 @@ deliverables/
 | Twinkles, moon, hero star | `Artwork.tsx` | Placed in the cover's own pixel space, on the 82 stars detected in the painting. |
 | Water | `AnimatedOcean.tsx` | The painted sea is isolated by `ocean-mask.png` and redrawn in thin strips that sway, more strongly nearer the viewer, with shimmering glints on the moon's reflection. |
 | Readability gradients | `Atmosphere.tsx` | A soft black gradient behind the lyrics, plus a light shade at the top for the title. |
-| Title / credits | `Credits.tsx` | Shown at the top of the frame from the first frame, clear of the lyrics, then again at the end. |
-| Lyrics | `LyricPhrase.tsx` | Each phrase fades in and rises. Words light up from muted silver to pearl as they are sung, and italic emphasis words grow very slightly. The last phrase dissolves slowly. |
+| Title / credits | `Credits.tsx` | Playfair italic title whose letters surface one by one, over tracked Cormorant capitals. Shown at the top from the first frame, clear of the lyrics, and again at the end. |
+| Lyrics | `LyricPhrase.tsx` | Set in Playfair Display SemiBold, with italic for emphasis. See *Lyric animation* below. |
 | Finish | `Atmosphere.tsx` (`FilmFinish`) | Vignette and fine grain. |
+
+### Lyric animation
+
+Each word goes through four stages (timings are in `config.animation`):
+
+1. **Ghost:** the phrase surfaces faintly, word by word, so it can be read ahead of the vocal.
+2. **Bloom:** when a word is sung, its letters come into focus one after another. They rise into place, shift from silver to pearl, and catch the light briefly.
+3. **Sheen:** a single sweep of moonlight crosses each *emphasis* word. Some words also get a touch tied to their meaning (`config.wordEffects`): a small star glints beside *star*, a soft halo blooms behind *moon*, and the letters of *apart* drift apart while the note is held.
+4. **Exit:** words drift upward and blur away in a left-to-right wave. The final line instead dissolves letter by letter, like stardust, into the sky.
 
 Every value is a pure function of the frame number, and all randomness is seeded, so each render comes out the same.
 
-**Everything you would want to adjust is in [`src/config.ts`](src/config.ts):** fonts, text size, line width, lyric and title position, colours, glow intensity, animation speed, fade and rise amounts, push-in amount, twinkle strength, moon breathing, ocean ripple, vignette, grain, and intro and outro timing.
+**Everything you would want to adjust is in [`src/config.ts`](src/config.ts):** fonts, text size, line width, ghost/bloom/exit timings, word effects, lyric and title position, colours, glow intensity, animation speed, fade and rise amounts, push-in amount, twinkle strength, moon breathing, ocean ripple, vignette, grain, and intro and outro timing.
 
 ## Commands
 

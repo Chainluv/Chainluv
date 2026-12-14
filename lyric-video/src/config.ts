@@ -43,21 +43,24 @@ export const config = {
 
   // ── Typography ───────────────────────────────────────────────────────────
   type: {
-    family: '"Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif',
-    weight: 500, // Medium
+    /** Lyric typeface. Playfair Display: high-contrast, elegant, with real bold weights. */
+    family: '"Playfair Display", "Bodoni Moda", Didot, "Times New Roman", serif',
+    weight: 600, // SemiBold
     emphasisStyle: 'italic' as const,
     /** Lyric size used for short lines … */
-    maxFontSize: 80,
-    /** … shrinking toward this for the longest line. */
-    minFontSize: 66,
+    maxFontSize: 86,
+    /** … shrinking toward this for long lines (the line-width fit can go a little lower). */
+    minFontSize: 60,
     /** Characters per line above which the font starts shrinking. */
-    shrinkAfterChars: 22,
-    letterSpacingEm: 0.03,
-    lineHeight: 1.16,
+    shrinkAfterChars: 14,
+    letterSpacingEm: 0.01,
+    lineHeight: 1.22,
     /** Maximum width of a lyric line (keeps clear of the right-hand UI buttons). */
-    maxLineWidth: 820,
+    maxLineWidth: 840,
     /** Extra scale for emphasised words (1 = none). */
-    emphasisScale: 1.045,
+    emphasisScale: 1.04,
+    /** Typeface for the small tracked capitals (artist name). */
+    capsFamily: '"Cormorant Garamond", Garamond, serif',
   },
 
   // ── Glow & shadow (keep restrained) ──────────────────────────────────────
@@ -92,22 +95,50 @@ export const config = {
 
   // ── Lyric animation ──────────────────────────────────────────────────────
   animation: {
-    /** Global speed multiplier for fades/rises (1 = default, 0.8 = faster, 1.3 = slower). */
+    /** Global speed multiplier for all text motion (0.8 = snappier, 1.3 = dreamier). */
     speed: 1,
-    fadeInSec: 0.34,
-    fadeOutSec: 0.42,
-    risePx: 14,
-    /** How early (s) a word starts revealing before it is sung. */
-    wordLeadSec: 0.1,
-    /** How long a word takes to light up from muted silver to pearl. */
-    wordIlluminateSec: 0.22,
-    /** Words reveal (fade in) this long before the line's first word, in a soft stagger. */
-    wordRevealSec: 0.3,
+    // 1) GHOST — the phrase surfaces faintly so it can be read ahead of the vocal
+    ghostOpacity: 0.38,
+    ghostBlurPx: 1.8,
+    ghostRisePx: 12,
+    ghostInSec: 0.5,
+    /** Stagger between words as the ghost phrase surfaces. */
+    ghostStaggerSec: 0.035,
+    // 2) BLOOM — each word comes into focus letter by letter as it is sung
+    wordLeadSec: 0.08,
+    bloomSec: 0.42,
+    /** Delay between letters within a word (capped so long words still land on time). */
+    letterStaggerSec: 0.022,
+    maxLetterSpreadSec: 0.24,
+    bloomRisePx: 9,
+    /** Brief over-bright "catch of light" as a word lands (0 disables). */
+    bloomFlash: 0.55,
+    // 3) SHEEN — a band of moonlight sweeps across emphasis words once they are sung
+    sheen: true,
+    sheenDelaySec: 0.15,
+    sheenSec: 0.9,
+    // 4) EXIT — words drift up and dissolve in a left-to-right wave
+    exitWordSec: 0.48,
+    exitStaggerSec: 0.022,
+    exitRisePx: 18,
+    exitBlurPx: 9,
+    /** Final phrase: letters drift away like stardust over this long. */
+    finalDissolveSec: 1.7,
     /** Do not let a phrase stay on screen longer than this past its last word. */
     maxHoldSec: 2.4,
-    /** Gentle blur applied while fading (px). 0 disables. */
-    blurPx: 6,
   },
+
+  /**
+   * Word-specific touches, applied to *emphasised* words whose text starts with the key.
+   *   sparkle — a small four-point star glints beside the word
+   *   halo    — a soft moonlit glow blooms behind the word
+   *   spread  — the letters drift apart while the word is held
+   */
+  wordEffects: {
+    star: 'sparkle',
+    moon: 'halo',
+    apart: 'spread',
+  } as Record<string, 'sparkle' | 'halo' | 'spread'>,
 
   // ── Background motion (all understated) ──────────────────────────────────
   background: {
@@ -138,8 +169,6 @@ export const config = {
     fadeOutSec: 1.0,
   },
   outro: {
-    /** The last phrase dissolves slowly into the sky (seconds). */
-    finalDissolveSec: 1.3,
     /** Credits return at the top for the closing moment. */
     creditsInSec: 53.2,
     creditsFadeSec: 1.2,

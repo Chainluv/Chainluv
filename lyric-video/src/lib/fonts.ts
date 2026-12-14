@@ -1,23 +1,25 @@
-import '@fontsource/cormorant-garamond/400.css';
+import '@fontsource/playfair-display/500.css';
+import '@fontsource/playfair-display/600.css';
+import '@fontsource/playfair-display/500-italic.css';
+import '@fontsource/playfair-display/600-italic.css';
 import '@fontsource/cormorant-garamond/500.css';
 import '@fontsource/cormorant-garamond/600.css';
-import '@fontsource/cormorant-garamond/400-italic.css';
-import '@fontsource/cormorant-garamond/500-italic.css';
 import {useEffect, useState} from 'react';
 import {continueRender, delayRender} from 'remotion';
 
 const FACES = [
-  '400 80px "Cormorant Garamond"',
+  '500 80px "Playfair Display"',
+  '600 80px "Playfair Display"',
+  'italic 500 80px "Playfair Display"',
+  'italic 600 80px "Playfair Display"',
   '500 80px "Cormorant Garamond"',
   '600 80px "Cormorant Garamond"',
-  'italic 400 80px "Cormorant Garamond"',
-  'italic 500 80px "Cormorant Garamond"',
 ];
 
 /** Blocks rendering until every font face is loaded, so text never renders in a fallback. */
 export const useFontsReady = () => {
   const [ready, setReady] = useState(false);
-  const [handle] = useState(() => delayRender('Loading Cormorant Garamond'));
+  const [handle] = useState(() => delayRender('Loading fonts'));
   useEffect(() => {
     Promise.all(FACES.map((f) => document.fonts.load(f, 'Moon & Star abc'))).then(() => {
       setReady(true);

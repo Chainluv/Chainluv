@@ -2,7 +2,7 @@
   "name": "lyric-video",
   "version": "1.0.0",
   "private": true,
-  "description": "Reusable Remotion lyric-video template (Moon & Star \u2014 Sarah Arscott)",
+  "description": "Reusable Remotion lyric-video template (Moon & Star — Sarah Arscott)",
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "prepare-assets": "python3 scripts/prepare_assets.py",
@@ -13,7 +13,13 @@
     "align": "python3 scripts/align_lyrics.py"
   },
   "dependencies": {
+    "@fontsource/bodoni-moda": "^5.3.1",
     "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/dm-serif-display": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/gilda-display": "^5.3.1",
+    "@fontsource/libre-caslon-display": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
     "@remotion/cli": "^4.0.549",
     "@remotion/layout-utils": "^4.0.549",
     "react": "^18.3.1",

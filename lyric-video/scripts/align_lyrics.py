@@ -35,10 +35,10 @@ OVERRIDES = ROOT / "scripts" / "timing_overrides.json"
 OUT_JSON = ROOT / "public" / "lyrics.json"
 
 # Phrase-window parameters (seconds)
-LEAD_IN = 0.38          # phrase starts fading in this long before its first word
+LEAD_IN = 0.5           # phrase starts fading in this long before its first word
 MAX_HOLD = 2.4          # longest a phrase stays on screen after its last word starts
 MIN_LAST_LIT = 0.40     # last word must be visible at least this long after it is sung
-CROSSFADE = 0.22        # overlap between an outgoing and incoming phrase
+CROSSFADE = 0.25        # overlap between an outgoing and incoming phrase
 
 # Words the CMU dictionary does not know, mapped to how they are pronounced.
 PRONOUNCE = {"feelin'": "feeling", "doin'": "doing", "sayin'": "saying",
