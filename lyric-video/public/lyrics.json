@@ -1,0 +1,1298 @@
+{
+  "version": 1,
+  "units": "seconds",
+  "notes": [
+    "Word times come from offline forced alignment (PocketSphinx) on an isolated vocal stem.",
+    "source=aligned: aligner output; repaired: line-initial word moved to the vocal onset before the next word; manual: set in scripts/timing_overrides.json.",
+    "Sung vowels make word *ends* approximate (+/- ~0.15 s); starts are generally tighter.",
+    "Phrase start/end are the on-screen window (fade-in starts / fade-out ends).",
+    "Edit times here and run `python3 scripts/align_lyrics.py --rebuild-windows`, or edit start/end directly."
+  ],
+  "phrases": [
+    {
+      "id": 1,
+      "text": "If you be the moon, baby, I could be your star",
+      "lines": [
+        "If you be the moon, baby,",
+        "I could be your star"
+      ],
+      "start": 1.84,
+      "end": 5.58,
+      "words": [
+        {
+          "text": "If",
+          "start": 2.22,
+          "end": 2.55,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "you",
+          "start": 2.55,
+          "end": 2.69,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 2.69,
+          "end": 2.98,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "the",
+          "start": 2.98,
+          "end": 3.07,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "moon,",
+          "start": 3.07,
+          "end": 3.58,
+          "line": 0,
+          "emphasis": true,
+          "source": "aligned"
+        },
+        {
+          "text": "baby,",
+          "start": 3.58,
+          "end": 4.06,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 4.06,
+          "end": 4.23,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "could",
+          "start": 4.23,
+          "end": 4.44,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 4.44,
+          "end": 4.63,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 4.63,
+          "end": 4.74,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star",
+          "start": 4.74,
+          "end": 5.41,
+          "line": 1,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "I hate feeling like we miles and miles and miles apart",
+      "lines": [
+        "I hate feeling like we",
+        "miles and miles and miles apart"
+      ],
+      "start": 5.36,
+      "end": 9.01,
+      "words": [
+        {
+          "text": "I",
+          "start": 5.74,
+          "end": 5.83,
+          "line": 0,
+          "emphasis": false,
+          "source": "repaired"
+        },
+        {
+          "text": "hate",
+          "start": 5.83,
+          "end": 6.14,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "feeling",
+          "start": 6.14,
+          "end": 6.52,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "like",
+          "start": 6.52,
+          "end": 6.84,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 6.84,
+          "end": 6.97,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 6.97,
+          "end": 7.27,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 7.27,
+          "end": 7.43,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 7.43,
+          "end": 7.69,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 7.69,
+          "end": 7.86,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 7.86,
+          "end": 8.14,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "apart",
+          "start": 8.14,
+          "end": 8.77,
+          "line": 1,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "I hate feeling like we miles and miles and miles apart",
+      "lines": [
+        "I hate feeling like we",
+        "miles and miles and miles apart"
+      ],
+      "start": 8.79,
+      "end": 12.7,
+      "words": [
+        {
+          "text": "I",
+          "start": 9.17,
+          "end": 9.28,
+          "line": 0,
+          "emphasis": false,
+          "source": "repaired"
+        },
+        {
+          "text": "hate",
+          "start": 9.28,
+          "end": 9.54,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "feeling",
+          "start": 9.54,
+          "end": 10.03,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "like",
+          "start": 10.03,
+          "end": 10.27,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 10.27,
+          "end": 10.41,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 10.41,
+          "end": 10.67,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 10.67,
+          "end": 10.82,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 10.82,
+          "end": 11.09,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 11.09,
+          "end": 11.25,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 11.25,
+          "end": 11.5,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "apart",
+          "start": 11.5,
+          "end": 12.45,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Cuz if you the moon? Can I be your star?",
+      "lines": [
+        "Cuz if you the moon?",
+        "Can I be your star?"
+      ],
+      "start": 12.9,
+      "end": 16.11,
+      "words": [
+        {
+          "text": "Cuz",
+          "start": 13.28,
+          "end": 13.45,
+          "line": 0,
+          "emphasis": false,
+          "source": "repaired"
+        },
+        {
+          "text": "if",
+          "start": 13.45,
+          "end": 13.61,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "you",
+          "start": 13.61,
+          "end": 13.71,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "the",
+          "start": 13.71,
+          "end": 13.8,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "moon?",
+          "start": 13.8,
+          "end": 14.42,
+          "line": 0,
+          "emphasis": true,
+          "source": "aligned"
+        },
+        {
+          "text": "Can",
+          "start": 14.42,
+          "end": 14.68,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 14.68,
+          "end": 14.83,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 14.83,
+          "end": 15.02,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 15.02,
+          "end": 15.11,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star?",
+          "start": 15.11,
+          "end": 15.78,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "If you the moon? Can I be your star?",
+      "lines": [
+        "If you the moon?",
+        "Can I be your star?"
+      ],
+      "start": 16.35,
+      "end": 19.32,
+      "words": [
+        {
+          "text": "If",
+          "start": 16.73,
+          "end": 17.03,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "you",
+          "start": 17.03,
+          "end": 17.14,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "the",
+          "start": 17.14,
+          "end": 17.21,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "moon?",
+          "start": 17.21,
+          "end": 17.83,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "Can",
+          "start": 17.83,
+          "end": 18.08,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 18.08,
+          "end": 18.22,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 18.22,
+          "end": 18.44,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 18.44,
+          "end": 18.54,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star?",
+          "start": 18.54,
+          "end": 19.09,
+          "line": 1,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "I hate feeling like we miles and miles and miles apart",
+      "lines": [
+        "I hate feeling like we",
+        "miles and miles and miles apart"
+      ],
+      "start": 19.1,
+      "end": 22.73,
+      "words": [
+        {
+          "text": "I",
+          "start": 19.48,
+          "end": 19.63,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "hate",
+          "start": 19.63,
+          "end": 20.11,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "feeling",
+          "start": 20.11,
+          "end": 20.29,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "like",
+          "start": 20.29,
+          "end": 20.54,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 20.54,
+          "end": 20.64,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 20.64,
+          "end": 20.97,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 20.97,
+          "end": 21.11,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 21.11,
+          "end": 21.38,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 21.38,
+          "end": 21.56,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 21.56,
+          "end": 21.84,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "apart",
+          "start": 21.84,
+          "end": 22.89,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "I hate feeling like we miles and miles and miles apart",
+      "lines": [
+        "I hate feeling like we",
+        "miles and miles and miles apart"
+      ],
+      "start": 22.51,
+      "end": 26.42,
+      "words": [
+        {
+          "text": "I",
+          "start": 22.89,
+          "end": 22.97,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "hate",
+          "start": 22.97,
+          "end": 23.31,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "feeling",
+          "start": 23.31,
+          "end": 23.6,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "like",
+          "start": 23.6,
+          "end": 23.98,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 23.98,
+          "end": 24.06,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 24.06,
+          "end": 24.4,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 24.4,
+          "end": 24.53,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 24.53,
+          "end": 24.78,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 24.78,
+          "end": 24.93,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 24.93,
+          "end": 25.19,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "apart",
+          "start": 25.19,
+          "end": 26.17,
+          "line": 1,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Cuz if you the moon? Can I be your star?",
+      "lines": [
+        "Cuz if you the moon?",
+        "Can I be your star?"
+      ],
+      "start": 26.69,
+      "end": 30.0,
+      "words": [
+        {
+          "text": "Cuz",
+          "start": 27.07,
+          "end": 27.13,
+          "line": 0,
+          "emphasis": false,
+          "source": "repaired"
+        },
+        {
+          "text": "if",
+          "start": 27.13,
+          "end": 27.41,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "you",
+          "start": 27.41,
+          "end": 27.49,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "the",
+          "start": 27.49,
+          "end": 27.61,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "moon?",
+          "start": 27.61,
+          "end": 28.16,
+          "line": 0,
+          "emphasis": true,
+          "source": "aligned"
+        },
+        {
+          "text": "Can",
+          "start": 28.16,
+          "end": 28.48,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 28.48,
+          "end": 28.53,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 28.53,
+          "end": 28.71,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 28.71,
+          "end": 28.85,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star?",
+          "start": 28.85,
+          "end": 29.75,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "If you the moon? Can I be your star?",
+      "lines": [
+        "If you the moon?",
+        "Can I be your star?"
+      ],
+      "start": 30.14,
+      "end": 33.22,
+      "words": [
+        {
+          "text": "If",
+          "start": 30.52,
+          "end": 30.83,
+          "line": 0,
+          "emphasis": false,
+          "source": "repaired"
+        },
+        {
+          "text": "you",
+          "start": 30.83,
+          "end": 30.93,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "the",
+          "start": 30.93,
+          "end": 31.2,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "moon?",
+          "start": 31.2,
+          "end": 31.55,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "Can",
+          "start": 31.55,
+          "end": 31.88,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 31.88,
+          "end": 31.95,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 31.95,
+          "end": 32.11,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 32.11,
+          "end": 32.22,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star?",
+          "start": 32.22,
+          "end": 32.85,
+          "line": 1,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Can I be your star?",
+      "lines": [
+        "Can I be your star?"
+      ],
+      "start": 34.59,
+      "end": 36.73,
+      "words": [
+        {
+          "text": "Can",
+          "start": 34.97,
+          "end": 35.27,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 35.27,
+          "end": 35.3,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 35.3,
+          "end": 35.63,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 35.63,
+          "end": 35.73,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star?",
+          "start": 35.73,
+          "end": 36.21,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Can I be your star?",
+      "lines": [
+        "Can I be your star?"
+      ],
+      "start": 38.03,
+      "end": 39.87,
+      "words": [
+        {
+          "text": "Can",
+          "start": 38.41,
+          "end": 38.71,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "I",
+          "start": 38.71,
+          "end": 38.8,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "be",
+          "start": 38.8,
+          "end": 39.01,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "your",
+          "start": 39.01,
+          "end": 39.1,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "star?",
+          "start": 39.1,
+          "end": 39.6,
+          "line": 0,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "I hate feelin' like we miles and miles and miles apart",
+      "lines": [
+        "I hate feelin' like we",
+        "miles and miles and miles apart"
+      ],
+      "start": 39.65,
+      "end": 43.45,
+      "words": [
+        {
+          "text": "I",
+          "start": 40.03,
+          "end": 40.16,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "hate",
+          "start": 40.16,
+          "end": 40.57,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "feelin'",
+          "start": 40.57,
+          "end": 40.86,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "like",
+          "start": 40.86,
+          "end": 41.14,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 41.14,
+          "end": 41.3,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 41.3,
+          "end": 41.56,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 41.56,
+          "end": 41.7,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 41.7,
+          "end": 41.97,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "and",
+          "start": 41.97,
+          "end": 42.17,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "miles",
+          "start": 42.17,
+          "end": 42.45,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "apart",
+          "start": 42.45,
+          "end": 43.04,
+          "line": 1,
+          "emphasis": true,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Like, what you doin', what you sayin'?",
+      "lines": [
+        "Like, what you doin',",
+        "what you sayin'?"
+      ],
+      "start": 43.71,
+      "end": 45.93,
+      "words": [
+        {
+          "text": "Like,",
+          "start": 44.09,
+          "end": 44.33,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "what",
+          "start": 44.33,
+          "end": 44.56,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "you",
+          "start": 44.56,
+          "end": 44.68,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "doin',",
+          "start": 44.68,
+          "end": 44.94,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "what",
+          "start": 44.94,
+          "end": 45.44,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "you",
+          "start": 45.44,
+          "end": 45.53,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "sayin'?",
+          "start": 45.53,
+          "end": 46.02,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "How it's goin', how we playin'?",
+      "lines": [
+        "How it's goin',",
+        "how we playin'?"
+      ],
+      "start": 45.71,
+      "end": 47.62,
+      "words": [
+        {
+          "text": "How",
+          "start": 46.02,
+          "end": 46.28,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "it's",
+          "start": 46.28,
+          "end": 46.43,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "goin',",
+          "start": 46.43,
+          "end": 46.84,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "how",
+          "start": 46.84,
+          "end": 47.04,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 47.04,
+          "end": 47.22,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "playin'?",
+          "start": 47.22,
+          "end": 47.64,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "How we gonna do this thing like",
+      "lines": [
+        "How we gonna",
+        "do this thing like"
+      ],
+      "start": 47.4,
+      "end": 50.95,
+      "words": [
+        {
+          "text": "How",
+          "start": 47.64,
+          "end": 47.95,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "we",
+          "start": 47.95,
+          "end": 48.17,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "gonna",
+          "start": 48.17,
+          "end": 48.5,
+          "line": 0,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "do",
+          "start": 48.5,
+          "end": 48.78,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "this",
+          "start": 48.78,
+          "end": 49.01,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "thing",
+          "start": 49.01,
+          "end": 49.44,
+          "line": 1,
+          "emphasis": false,
+          "source": "aligned"
+        },
+        {
+          "text": "like",
+          "start": 49.44,
+          "end": 50.7,
+          "line": 1,
+          "emphasis": false,
+          "source": "manual"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "I mean, like",
+      "lines": [
+        "I mean, like"
+      ],
+      "start": 51.36,
+      "end": 54.2,
+      "words": [
+        {
+          "text": "I",
+          "start": 51.74,
+          "end": 51.98,
+          "line": 0,
+          "emphasis": false,
+          "source": "manual"
+        },
+        {
+          "text": "mean,",
+          "start": 52.0,
+          "end": 52.4,
+          "line": 0,
+          "emphasis": false,
+          "source": "manual"
+        },
+        {
+          "text": "like",
+          "start": 52.72,
+          "end": 53.95,
+          "line": 0,
+          "emphasis": true,
+          "source": "manual"
+        }
+      ]
+    }
+  ]
+}

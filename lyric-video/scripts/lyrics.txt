@@ -1,0 +1,22 @@
+# Lyric display spec — one on-screen phrase per line, in singing order.
+#   " / "  forces a line break (max two lines per phrase)
+#   *word* renders that word in italic emphasis
+# The words themselves must stay exactly as sung; only capitalisation is normalised
+# (first letter of each phrase is capitalised, other words keep their case except a
+# stray capital like "You" mid-sentence is lowered).
+If you be the *moon*, baby, / I could be your *star*
+I hate feeling like we / miles and miles and miles *apart*
+I hate feeling like we / miles and miles and miles apart
+cuz if you the *moon*? / Can I be your star?
+if You the moon? / Can I be your *star*?
+I hate feeling like we / miles and miles and miles apart
+I hate feeling like we / miles and miles and miles *apart*
+cuz if you the *moon*? / Can I be your star?
+if You the moon? / Can I be your *star*?
+Can I be your star?
+Can I be your *star*?
+I hate feelin' like we / miles and miles and miles *apart*
+Like, what you doin', / what you sayin'?
+How it's goin', / how we playin'?
+How we gonna / do this thing like
+I mean, *like*

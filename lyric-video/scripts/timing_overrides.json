@@ -1,0 +1,9 @@
+{
+  "_comment": "Manual word-time corrections (seconds). phrase/word are 1-based. Checked against the vocal stem's onset curve.",
+  "words": [
+    { "phrase": 15, "word": 7, "end": 50.7, "_why": "'like' is held until ~50.7 s" },
+    { "phrase": 16, "word": 1, "start": 51.74, "end": 51.98 },
+    { "phrase": 16, "word": 2, "start": 52.0, "end": 52.4 },
+    { "phrase": 16, "word": 3, "start": 52.72, "end": 53.95, "_why": "aligner placed it at 53.77; vocal onset is 52.72 and the note is held to ~53.9 s" }
+  ]
+}
