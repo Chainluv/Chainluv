@@ -1,0 +1,15 @@
+// shared pieces from the Threads tutorial
+const lock=(w,o='')=>`<img src="lockup.png" style="display:block;width:${w}px;${o}">`,mark=(w,o='')=>`<img src="mark.png" style="display:block;width:${w}px;${o}">`;
+const pic=(s,ring='#30333b')=>`<div style="width:${s}px;height:${s}px;border-radius:50%;background:#0a0c0d;box-shadow:0 0 0 ${Math.max(1.5,s*.02)}px ${ring};display:flex;align-items:center;justify-content:center">${mark(s*.72)}</div>`;
+const frame=(scr,gl=1,bg='#0f1014')=>`<div class="a" style="left:-19px;top:-19px;width:630px;height:1318px;border-radius:107px;background:linear-gradient(135deg,#8d9097,#33363c 22%,#1b1d21 50%,#43464d 80%,#a4a7ae);box-shadow:0 60px 120px #000c,0 0 140px #8a5cff40"></div><div class="a" style="left:-14px;top:-14px;width:620px;height:1308px;border-radius:102px;background:#050506"></div><div class="a" style="left:-24px;top:250px;width:6px;height:70px;background:#55585f;border-radius:3px"></div><div class="a" style="left:-24px;top:345px;width:6px;height:110px;background:#55585f;border-radius:3px"></div><div class="a" style="left:610px;top:330px;width:6px;height:160px;background:#55585f;border-radius:3px"></div>
+ <div class="a" style="left:0;top:0;width:592px;height:1280px;border-radius:88px;overflow:hidden;background:${bg}">${scr}${status()}<div class="a" style="inset:0;background:linear-gradient(115deg,#ffffff14,transparent 32%);opacity:${gl}"></div></div>`;
+// ---------- camera ----------
+const CX=540,CY=945;
+function cam(t){let i=0;while(i<CAM.length-2&&t>=CAM[i+1][0])i++;const a=CAM[i],b=CAM[i+1],k=io(cl((t-a[0])/(b[0]-a[0])));return {s:Math.exp(mix(Math.log(a[1]),Math.log(b[1]),k)),x:mix(a[2],b[2],k),y:mix(a[3],b[3],k),tilt:mix(a[4],b[4],k)}}
+const layer=(h,o,bg,x='')=>o<=0?'':`<div class="a" style="inset:0;background:${bg};opacity:${o};${x}">${h}</div>`;
+const hdr=()=>A(58,124,'',lock(600))+A(692,146,`width:2px;height:74px;background:${C}`,'')+A(722,152,'font-size:22px;letter-spacing:.14em;line-height:1.45','INSTAGRAM<br>TUTORIAL SERIES','mo')+A(76,272,`width:928px;height:3px;background:${C}`,'');
+const chdr=(k=1)=>A(0,100,'width:1080px;display:flex;justify-content:center;align-items:center;gap:14px',`<div style="width:${130*k}px;height:3px;background:${C}"></div>${lock(620)}<div style="width:${130*k}px;height:3px;background:${C}"></div>`);
+function title(n,s,t,a,b){const k=pr(t,a,.4),o=fade(t,a,b,.18,.12),fs=fit(`0${n} / ${s}`,928,112);return A(76,326+(112-fs)/2+(1-k)*24,`font-size:${fs}px;opacity:${o}`,`0${n} <span style="color:${L};display:inline-block;transform:translateY(${(1-k)*-40}px)">/</span> ${s}`,'an')}
+const foot=s=>A(90,1530,`width:900px;height:3px;background:${C}`,'')+A(0,1562,'width:1080px;text-align:center;font-size:44px;letter-spacing:.24em',s,'an');
+const mask=(y,h,s)=>`<div class="a" style="left:0;top:${y}px;width:1080px;height:${h}px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 20px,#000 ${h-110}px,transparent)"><div class="a" style="left:0;top:${-y}px;width:1080px;height:1920px">${s}</div></div>`;
+const GR=`<div class="a" style="inset:0;background:radial-gradient(circle at 50% 58%,#221a3f 0,#0a0c0d00 52%)"></div>`;
